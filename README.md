@@ -4,7 +4,6 @@ Website for the Bengaluru Viveka Cup, a tennis-ball cricket tournament on 15, 16
 It is part of Bengaluru Vivekotsava and is conducted by the Khelo Bharat Forum of ABVP Bengaluru Mahanagar.
 
 - `index.html`: the whole website. Open it in a browser to preview it.
-- `create_registration_form.gs`: creates the team registration Google Form. Instructions are at the top of the file.
 
 ## Updating the site
 
