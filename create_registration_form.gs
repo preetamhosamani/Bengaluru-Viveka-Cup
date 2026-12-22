@@ -18,7 +18,7 @@ function createRegistrationForm() {
       'Team: 7 main players including the wicketkeeper, plus 3 substitutes. ' +
       'Every player must be a student aged 18 to 25 with a valid student ID.\n\n' +
       'Questions: 6362766187 or 7624816509\n' +
-      'Organised by ABVP Bengaluru Mahanagar under the forum of Khelo Bharat.')
+      'Part of Bengaluru Vivekotsava. Conducted by the Khelo Bharat Forum of ABVP Bengaluru Mahanagar.')
     .setConfirmationMessage('Your team details have been received. For questions, call 6362766187 or 7624816509.')
     .setAllowResponseEdits(true)
     .setProgressBar(true);
@@ -36,7 +36,6 @@ function createRegistrationForm() {
     .requireNumberBetween(18, 25).build();
 
   text('Team name');
-  text('College');
   text('Captain name');
   text('Captain mobile number', '10 digits, without +91').setValidation(phoneRule);
 
