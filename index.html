@@ -22,7 +22,7 @@
 const TOURNAMENT = {
 
   // REGISTRATION
-  registrationLink: "",                 // paste the Google Form link between the quotes
+  registrationLink: "https://docs.google.com/forms/d/e/1FAIpQLSf8aDsJObjceHL51bBCbhQohVmNu8r8G5b3-saFc2e7g4XMUg/viewform",                 // paste the Google Form link between the quotes
   entryFee: "₹600",                     // per team
   howToPay: "UPI, at the end of the registration form",                         // e.g. "Pay by UPI to ..."
   lastDate: "2027-01-10",               // year-month-day. Closes at the end of this day.
@@ -429,7 +429,7 @@ let regState="";
 const drawReg=()=>{
   const link=safeLink(T.registrationLink), s=T.lastDate&&Date.now()>=at(T.lastDate,"00:00:00")+864e5?"closed":link?"open":"soon";
   if(s===regState)return; regState=s;
-  $("go").innerHTML=s==="open"?`<a class="btn" href="${esc(link)}" target="_blank" rel="noopener">Open the registration form</a>`:`<p class="st">${s==="closed"?"Registration has closed":"Registration opens soon"}</p>`;
+  $("go").innerHTML=s==="open"?`<a class="btn" href="${esc(link)}" target="_blank" rel="noopener">Register</a>`:`<p class="st">${s==="closed"?"Registration has closed":"Registration opens soon"}</p>`;
   all("[data-cta]").forEach(a=>a.textContent=s==="closed"?"Registration closed":"Register");
 };
 
