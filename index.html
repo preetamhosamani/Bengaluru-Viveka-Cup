@@ -287,7 +287,7 @@ h1 .b{display:block;font-size:clamp(52px,7.6vw,88px);margin-left:-.04em}
 .ov .why{grid-column:1/-1;color:#ffc48f;font-weight:600;font-size:16px}.ov .why:empty{display:none}
 .verdict{background:#050c09;border:1px solid var(--line);padding:22px}.verdict h3{font-size:28px;font-weight:800;color:var(--ball)}.verdict.no h3{color:#ffb070}.verdict p{margin-top:6px}
 .tally{display:grid;grid-template-columns:repeat(7,1fr);margin-top:18px;text-align:center}.tally dt{font-size:15px;color:var(--mist)}.tally dd{font-size:26px}
-.tally div{display:flex;flex-direction:column}.pb{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px}
+.tally div{display:flex;flex-direction:column}.pb{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
 @media(max-width:860px){.plan{grid-template-columns:1fr}.ov{grid-template-columns:54px minmax(0,1fr) 112px;gap:8px}}
 </style>
 <section class="band dark" id="bowling"><div class="in">
@@ -298,8 +298,6 @@ h1 .b{display:block;font-size:clamp(52px,7.6vw,88px);margin-left:-.04em}
     <div>
       <div class="verdict" id="verdict"><div role="status" aria-live="polite"><h3 id="vh"></h3><p id="vp"></p></div><dl class="tally" id="tally"></dl></div>
       <div class="pb"><button class="btn" type="button" id="clear">Clear the plan</button><button class="btn line" type="button" id="example">Load the example</button></div>
-      <h3>What this means for your team</h3>
-      <p class="lead" style="margin-top:6px">You need 6 bowlers from your 7 main players. If your wicketkeeper does not bowl, everyone else must.</p>
     </div>
   </div>
 </div></section>
